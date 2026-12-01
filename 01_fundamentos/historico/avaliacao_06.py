@@ -5,7 +5,7 @@ if ano % 400 == 0 or (ano % 4 == 0 and ano % 100 != 0):
     bissexto = True
 else:
     bissexto = False
-if dia < 1 or dia > 31 and mes < 1 or mes > 12:
+if dia < 1 or dia > 31:
     print("Data inválida")
 if mes == 1 or mes == 3 or mes == 5 or mes == 7 or mes == 8 or mes == 10 or mes == 12:
     print("Esse mês tem 31 dias")
