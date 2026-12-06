@@ -5,4 +5,4 @@ for bacteria in range(1, len(bacterias_colonia)):
     anterior = bacterias_colonia[bacteria - 1]
     porcentagem_bacterias = ((atual - anterior) / anterior) * 100
     porcentagem_crescimento.append(porcentagem_bacterias)
-print(f"A porcentagem de crescmento das bacterias é de {porcentagem_crescimento:.f2}")
+print(f"A porcentagem de crescimento das bacterias são {porcentagem_crescimento}")
