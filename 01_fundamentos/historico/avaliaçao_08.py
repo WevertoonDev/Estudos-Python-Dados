@@ -9,4 +9,4 @@ for produtos in lista:
         doces += 1
     else:
         amargos += 1 
-print(f"A quantidades de doces é : {doces} e a quantidade de amargos é : {amargos}")
+print(f"A quantidade de doces é : {doces} e a quantidade de amargos é : {amargos}")
