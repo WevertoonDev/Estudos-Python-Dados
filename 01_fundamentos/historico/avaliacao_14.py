@@ -16,5 +16,5 @@ for itens, especies in dados.items():
     if soma_especies > maior_soma:
         maior_soma = soma_especies
         maior_diversidade = media_area
-media_geral = soma_media / len(dados)
-print(maior_diversidade, maior_soma, media_geral)
+    media_geral = soma_media / len(dados)
+    print(f'A {itens} tem média de {media} espécies')
