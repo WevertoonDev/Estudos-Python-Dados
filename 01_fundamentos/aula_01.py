@@ -840,12 +840,3 @@ aluno = {
 }
 aluno["curso"] = "Python"
 print(aluno)
-#pratica 56
-aluno = {
-    "nome": "Carlos",
-    "idade": 21,
-    "nota": 9.0,
-    "curso": "Python"
-}
-del aluno["idade"]
-print(aluno)
