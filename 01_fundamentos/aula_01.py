@@ -820,23 +820,3 @@ aluno = {
 print(aluno["nome"])
 print(aluno["idade"])
 print(aluno["nota"])
-
-#pratica 54
-aluno = {
-    "nome": "Carlos",
-    "idade": 20,
-    "nota": 8.5
-}
-aluno["idade"] = 21
-aluno["nota"] = 9.0
-print(aluno["idade"], aluno["nota"])
-print(aluno)
-
-#pratcia 55 adicionado uma informacao
-aluno = {
-    "nome": "Carlos",
-    "idade": 21,
-    "nota": 9.0
-}
-aluno["curso"] = "Python"
-print(aluno)
