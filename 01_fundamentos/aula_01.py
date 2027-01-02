@@ -810,13 +810,3 @@ for i in range(len(numeros)):
             maior_abaixo = numeros[i]
             p_abaixo = i
 print(media, qtd_acima, qtd_abaixo, soma_acima, soma_abaixo, maior_abaixo, p_abaixo)
-
-#pratica 53 conceito : Dicionarios
-aluno = {
-    "nome": "Carlos",
-    "idade": 20,
-    "nota": 8.5
-}
-print(aluno["nome"])
-print(aluno["idade"])
-print(aluno["nota"])
